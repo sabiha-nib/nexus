@@ -18,9 +18,9 @@ export async function loadDataset(): Promise<{ data: Dataset; mode: DataMode }> 
   const db = supabase();
   if (db) try {
     const results = await Promise.all(TABLES.map(async ([, t]) => { const { data, error } = await db.from(t).select("*").limit(1000).abortSignal(AbortSignal.timeout(8000)); if (error) throw new Error(`${t}: ${error.message}`); return [t, data] as const; }));
-    const tables = Object.fromEntries(results); if (tables.skills.length && tables.employer_requirements.length) return (cache = { at: Date.now(), data: fromRows(tables), mode: "supabase" });
+    const tables = Object.fromEntries(results); if (tables.skills.length && tables.employer_requirements.length) { cache = { at: Date.now(), data: fromRows(tables), mode: "supabase" }; return cache; }
   } catch (e) { console.error("Supabase read failed; using bundled dataset.", e instanceof Error ? e.message : ""); }
-  return (cache = { at: Date.now() - TTL + 30_000, data: SEED, mode: "bundled" });
+  cache = { at: Date.now() - TTL + 30_000, data: SEED, mode: "bundled" }; return cache;
 }
 
 const memory: AgentRun[] = [];

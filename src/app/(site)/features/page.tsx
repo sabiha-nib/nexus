@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Doc, DocHead } from "@/components/site";
+import { buttonClass } from "@/components/ui";
+import { FEATURES } from "@/data/features";
+export const metadata: Metadata = { title: "Ten features you can check" };
+export default function Page() { return <><DocHead title="Ten features you can check"><p>Each one has a working page, something to do and something to see. Nothing needs an account. The five agents currently run on fixed rules because no AI model is connected, and every result says so.</p></DocHead><Doc><ol>{FEATURES.map((f) => <li key={f.id} id={f.id} className="grid gap-x-8 gap-y-3 border-b border-line py-8 lg:grid-cols-[4.5rem_1fr_13rem]"><p className="text-3xl font-semibold text-blue">{f.id}</p><div><h2 className="text-2xl">{f.title}</h2><dl className="mt-3 grid gap-x-5 gap-y-2 sm:grid-cols-[6rem_1fr]"><dt className="text-mute">Where</dt><dd><Link className="font-semibold text-blue-dark underline" href={f.route}>{f.route}</Link></dd><dt className="text-mute">Do</dt><dd>{f.do}</dd><dt className="text-mute">See</dt><dd>{f.see}</dd><dt className="text-mute">Check it</dt><dd>{f.verify}</dd></dl></div><div className="lg:text-right"><Link href={f.route} className={buttonClass("quiet")}>Open {f.id}</Link></div></li>)}</ol><p className="py-8">Automated results for each feature are on the <Link className="font-semibold text-blue-dark underline" href="/audit#tests">audit page</Link>.</p></Doc></>; }
