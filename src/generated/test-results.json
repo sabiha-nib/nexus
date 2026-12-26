@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:41:00.068Z",
+ "generatedAt": "2026-12-26T11:44:21.995Z",
  "target": "Production build, tested locally",
  "results": [
   {
@@ -329,12 +329,12 @@
   },
   {
    "group": "Functional",
-   "name": "F4 opens employer and occupation profiles and normalises wording",
+   "name": "F5 updates matches when skills change and returns guidance",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "F5 updates matches when skills change and returns guidance",
+   "name": "F4 opens employer and occupation profiles and normalises wording",
    "status": "Passed"
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "group": "Functional",
-   "name": "Student demo loads its profile and plan in one step",
+   "name": "F10 opens a run with context, checks, confidence and fallback status",
    "status": "Passed"
   },
   {
@@ -364,22 +364,22 @@
   },
   {
    "group": "Functional",
+   "name": "Student demo loads its profile and plan in one step",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
    "name": "F9 validates, adds, logs and removes a record that changes the analysis",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "F10 opens a run with context, checks, confidence and fallback status",
+   "name": "Reports download as CSV",
    "status": "Passed"
   },
   {
    "group": "Functional",
    "name": "Presentation moves with buttons and arrow keys",
-   "status": "Passed"
-  },
-  {
-   "group": "Functional",
-   "name": "Reports download as CSV",
    "status": "Passed"
   },
   {
@@ -424,8 +424,123 @@
   },
   {
    "group": "Live site",
-   "name": "Browser suite on the deployed site",
-   "status": "Not Executed"
+   "name": "All 22 public routes return a page without a login",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Every internal link on public pages resolves",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F1 filters recalculate vacancies and show an empty state",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F2 shows gap, severity and evidence for a chosen program",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F3 analyses a program and links to its audit record",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F4 opens employer and occupation profiles and normalises wording",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F5 updates matches when skills change and returns guidance",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F6 generates a plan, tracks completion and keeps it after a refresh",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F7 changes cohort and compares two cohorts",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F8 recalculates a scenario and labels it a projection",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F9 validates, adds, logs and removes a record that changes the analysis",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "F10 opens a run with context, checks, confidence and fallback status",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Student demo loads its profile and plan in one step",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Administrator demo is labelled as simulated",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Reports download as CSV",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Presentation moves with buttons and arrow keys",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Navigation switches to Bangla and stays switched",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "No page scrolls sideways at 375 pixels wide",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "The menu opens and navigates on a phone",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Every page has one main heading, and every control has a name",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Production writes without a sign-in are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Malformed, oversized and unknown requests are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Security headers are present and no secret reaches the browser",
+   "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "No browser errors during any test",
+   "status": "Passed"
   },
   {
    "group": "Live site",
