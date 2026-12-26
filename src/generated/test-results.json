@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:34:14.594Z",
+ "generatedAt": "2026-12-26T11:35:32.160Z",
  "target": "Production build, tested locally",
  "results": [
   {
@@ -309,12 +309,12 @@
   },
   {
    "group": "Functional",
-   "name": "F1 filters recalculate vacancies and show an empty state",
+   "name": "F2 shows gap, severity and evidence for a chosen program",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "F2 shows gap, severity and evidence for a chosen program",
+   "name": "F1 filters recalculate vacancies and show an empty state",
    "status": "Passed"
   },
   {
@@ -339,12 +339,12 @@
   },
   {
    "group": "Functional",
-   "name": "F7 changes cohort and compares two cohorts",
+   "name": "F6 generates a plan, tracks completion and keeps it after a refresh",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "F6 generates a plan, tracks completion and keeps it after a refresh",
+   "name": "F7 changes cohort and compares two cohorts",
    "status": "Passed"
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "group": "Functional",
-   "name": "F10 opens a run with context, checks, confidence and fallback status",
+   "name": "Administrator demo is labelled as simulated",
    "status": "Passed"
   },
   {
@@ -364,7 +364,7 @@
   },
   {
    "group": "Functional",
-   "name": "Administrator demo is labelled as simulated",
+   "name": "F10 opens a run with context, checks, confidence and fallback status",
    "status": "Passed"
   },
   {
@@ -374,12 +374,12 @@
   },
   {
    "group": "Functional",
-   "name": "Presentation moves with buttons and arrow keys",
+   "name": "Reports download as CSV",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "Reports download as CSV",
+   "name": "Presentation moves with buttons and arrow keys",
    "status": "Passed"
   },
   {
