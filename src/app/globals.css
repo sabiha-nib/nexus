@@ -26,3 +26,6 @@ dialog::backdrop { background: rgb(11 26 48 / 0.55); }
 .strand { stroke-dasharray: 1; animation: draw 1.4s cubic-bezier(.6,0,.2,1) both; }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } .strand { stroke-dasharray: none; } }
 @media print { .no-print { display: none !important; } body { background: #fff; } .print-full { margin: 0 !important; padding: 0 !important; } }
+
+/* Grid children may shrink, so wide tables scroll inside their own panel. */
+.grid > * { min-width: 0; }

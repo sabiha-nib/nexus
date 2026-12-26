@@ -1,1 +1,453 @@
-{"generatedAt":"2026-12-26T00:00:00Z","results":[]}
+{
+ "generatedAt": "2026-12-26T11:34:14.594Z",
+ "target": "Production build, tested locally",
+ "results": [
+  {
+   "group": "AI",
+   "name": "All five agents return schema-valid, fully verified output",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Every occupation, program and cohort runs without a failed check",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Every cited reference exists in the dataset",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Malformed model output is rejected and replaced",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "A fabricated evidence reference is rejected",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "A figure the engine did not calculate is rejected",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "A promise of employment is rejected",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "A provider failure falls back to rules",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Valid model output is accepted and labelled as model output",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "A region without records returns insufficient evidence",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Confidence is disclosed and never certain",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "The rule-based fallback is labelled with its reason",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Instruction-like text never reaches a provider",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Learner text is not kept in the audit record",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Agent context excludes graduate records from other tenants",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Requests with a protected characteristic are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Unknown agents and malformed identifiers are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Markup in an employer requirement is refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "The rate limiter blocks after its limit and then recovers",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Alignment Index matches a hand-worked weighted example",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Curriculum coverage counts supported weight only",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Severity thresholds hold at every boundary",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Gap score never goes below zero and levels normalise to 0–100",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Repeat postings from one employer do not raise demand",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Demand indicators stay between 0 and 100, and their weights total 1",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "A program without graduate evidence reports no gap, and coverage is not used instead",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Unsupported and unmapped outcomes never count as coverage",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Self-reported evidence does not change demonstrated proficiency",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Confidence stays between 0 and 0.95",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "The same input always gives the same result",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Missing graduate outcomes are left out of averages",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Yearly revenue multiplies out to the stated totals",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Unit economics follow the published formulas",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "The simulator equals the Genome when nothing is changed",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Raising a taught level raises projected alignment",
+   "status": "Passed"
+  },
+  {
+   "group": "Calculations",
+   "name": "Learning plans put prerequisites first",
+   "status": "Passed"
+  },
+  {
+   "group": "Data",
+   "name": "The dataset meets every minimum and has no broken links",
+   "status": "Passed"
+  },
+  {
+   "group": "Data",
+   "name": "Every employer phrase normalises to its recorded competency",
+   "status": "Passed"
+  },
+  {
+   "group": "Data",
+   "name": "Records survive the trip to database rows and back",
+   "status": "Passed"
+  },
+  {
+   "group": "Data",
+   "name": "Bangla and English interface strings cover the same keys",
+   "status": "Passed"
+  },
+  {
+   "group": "Data",
+   "name": "CSV export defuses spreadsheet formulas",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Row level security is on for every table",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "All required tables exist",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors see demonstration employers only",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors cannot see a private institution",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors cannot delete records",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors cannot change records",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors cannot read the change log",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Anonymous visitors cannot read memberships",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Server token hashes are not readable",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "AI run writes need the server token",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "AI run writes succeed with the server token",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "AI run records cannot be deleted by visitors",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "A member of tenant A sees tenant A but not tenant B",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "An employer representative can add a requirement for their own tenant",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "An employer representative cannot delete demonstration records",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "Writing into another tenant is refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "A user cannot grant themselves a role",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "An auditor can read their tenant but cannot change it",
+   "status": "Passed"
+  },
+  {
+   "group": "Database",
+   "name": "The change was written to the audit trail",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "All 22 public routes return a page without a login",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F1 filters recalculate vacancies and show an empty state",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F2 shows gap, severity and evidence for a chosen program",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Every internal link on public pages resolves",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F3 analyses a program and links to its audit record",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F4 opens employer and occupation profiles and normalises wording",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F5 updates matches when skills change and returns guidance",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F7 changes cohort and compares two cohorts",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F6 generates a plan, tracks completion and keeps it after a refresh",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F8 recalculates a scenario and labels it a projection",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F10 opens a run with context, checks, confidence and fallback status",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Student demo loads its profile and plan in one step",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Administrator demo is labelled as simulated",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "F9 validates, adds, logs and removes a record that changes the analysis",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Presentation moves with buttons and arrow keys",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Reports download as CSV",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Navigation switches to Bangla and stays switched",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Production writes without a sign-in are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Malformed, oversized and unknown requests are refused",
+   "status": "Passed"
+  },
+  {
+   "group": "Mobile",
+   "name": "The menu opens and navigates on a phone",
+   "status": "Passed"
+  },
+  {
+   "group": "Security",
+   "name": "Security headers are present and no secret reaches the browser",
+   "status": "Passed"
+  },
+  {
+   "group": "Mobile",
+   "name": "No page scrolls sideways at 375 pixels wide",
+   "status": "Passed"
+  },
+  {
+   "group": "Accessibility",
+   "name": "Every page has one main heading, and every control has a name",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "No browser errors during any test",
+   "status": "Passed"
+  },
+  {
+   "group": "Build",
+   "name": "TypeScript strict check",
+   "status": "Passed"
+  },
+  {
+   "group": "AI",
+   "name": "Quality of live model output",
+   "status": "Blocked",
+   "detail": "No model credentials are configured. Rejection of bad output was tested with a stand-in."
+  },
+  {
+   "group": "Security",
+   "name": "Sign-in and role checks with a real user session",
+   "status": "Not Executed",
+   "detail": "There is no sign-in screen. Role rules were tested directly in PostgreSQL."
+  },
+  {
+   "group": "Security",
+   "name": "Independent penetration test",
+   "status": "Not Executed"
+  },
+  {
+   "group": "Accessibility",
+   "name": "Screen reader review by a person",
+   "status": "Not Executed"
+  }
+ ]
+}
