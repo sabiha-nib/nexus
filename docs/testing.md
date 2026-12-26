@@ -23,7 +23,7 @@ This runs four suites in parallel and writes what happened to `src/generated/tes
 | `tests/rls.sh` | The real migrations and policies on a temporary PostgreSQL server |
 | `scripts/e2e.mjs` | Every route, the ten features, mobile widths, security headers |
 
-The database suite needs PostgreSQL 16 installed. The browser suite needs Playwright with Chromium. Set `BASE_URL` to test another server.
+The database suite needs PostgreSQL 16 installed. The browser suite needs Playwright with Chromium. Set `BASE_URL` to test another server, or `LIVE_URL` to check a deployed site as well. Live checks run one browser at a time, because Vercel's automatic protection refuses bursts from a single address.
 
 ## Not covered
 

@@ -2,12 +2,12 @@
 import { writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright");
-const BASE = process.env.BASE_URL ?? "http://localhost:3000"; const results = []; const errors = [];
+const BASE = process.env.BASE_URL ?? "http://localhost:3000"; const results = []; const errors = []; const refused = {};
 const ROUTES = ["/", "/app", "/features", "/demo-user", "/demo-admin", "/admin", "/data", "/security", "/architecture", "/presentation", "/pitchdeck", "/launch", "/audit", "/app/labor-market", "/app/skills-genome", "/app/curriculum", "/app/employers", "/app/career", "/app/learning-plan", "/app/outcomes", "/app/simulator", "/app/reports"];
 const ok = (c, m) => { if (!c) throw new Error(m); };
 const browser = await chromium.launch();
 async function test(group, name, fn, viewport = { width: 1360, height: 900 }) {
-  const ctx = await browser.newContext({ viewport }); const page = await ctx.newPage(); page.setDefaultTimeout(9000);
+  const ctx = await browser.newContext({ viewport }); const page = await ctx.newPage(); page.setDefaultTimeout(9000); page.on("response", (r) => { if ([403, 429].includes(r.status())) refused[r.status()] = (refused[r.status()] ?? 0) + 1; });
   page.on("pageerror", (e) => errors.push(`${name}: ${e.message}`)); page.on("console", (m) => m.type() === "error" && !/status of 4\d\d/.test(m.text()) && errors.push(`${name}: ${m.text()}`));
   try { await fn(page, ctx); results.push({ group, name, status: "Passed" }); } catch (e) { results.push({ group, name, status: "Failed", detail: String(e.message).split("\n")[0].slice(0, 220) }); } finally { await ctx.close(); }
 }
@@ -42,7 +42,8 @@ const jobs = [
   () => test(S, "Malformed, oversized and unknown requests are refused", async () => { ok((await post("/api/agents/run", "{")).status === 400, "bad JSON"); ok((await post("/api/agents/run", { agent: "x" })).status === 400, "unknown agent"); ok((await post("/api/agents/run", "x".repeat(9000))).status === 413, "oversized"); }),
   () => test(S, "Security headers are present and no secret reaches the browser", async (p) => { const r = await fetch(BASE + "/app"); for (const h of ["content-security-policy", "x-content-type-options", "x-frame-options", "referrer-policy"]) ok(r.headers.get(h), `Missing ${h}`); const bodies = []; p.on("response", async (x) => { if (/\.js|\/app/.test(x.url())) bodies.push(await x.text().catch(() => "")); }); await go(p, "/app"); await go(p, "/audit"); ok(bodies.length > 5, "Nothing scanned"); ok(!bodies.some((b) => /sb_secret_|sb_publishable_|service_role|sk-ant-|NEXUS_AUDIT_TOKEN/.test(b)), "Secret-like text found"); }),
 ];
-const queue = [...jobs]; await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await queue.shift()(); })); await browser.close();
+const queue = [...jobs]; await Promise.all(Array.from({ length: Number(process.env.E2E_WORKERS ?? 4) }, async () => { while (queue.length) await queue.shift()(); })); await browser.close();
 results.push({ group: F, name: "No browser errors during any test", status: errors.length ? "Failed" : "Passed", ...(errors.length ? { detail: errors[0].slice(0, 220) } : {}) });
 for (const r of results) console.log(`${r.status.padEnd(8)}${r.group}: ${r.name}${r.detail ? `\n         ${r.detail}` : ""}`); if (errors.length) console.log(errors.slice(0, 6).join("\n"));
+if (Object.keys(refused).length) console.log("Refused by the host:", refused);
 if (process.argv[2]) writeFileSync(process.argv[2], JSON.stringify(results)); process.exitCode = results.some((r) => r.status === "Failed") ? 1 : 0;

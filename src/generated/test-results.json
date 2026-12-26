@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:35:32.160Z",
+ "generatedAt": "2026-12-26T11:41:00.068Z",
  "target": "Production build, tested locally",
  "results": [
   {
@@ -314,12 +314,12 @@
   },
   {
    "group": "Functional",
-   "name": "F1 filters recalculate vacancies and show an empty state",
+   "name": "Every internal link on public pages resolves",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "Every internal link on public pages resolves",
+   "name": "F1 filters recalculate vacancies and show an empty state",
    "status": "Passed"
   },
   {
@@ -354,17 +354,12 @@
   },
   {
    "group": "Functional",
-   "name": "Administrator demo is labelled as simulated",
-   "status": "Passed"
-  },
-  {
-   "group": "Functional",
    "name": "Student demo loads its profile and plan in one step",
    "status": "Passed"
   },
   {
    "group": "Functional",
-   "name": "F10 opens a run with context, checks, confidence and fallback status",
+   "name": "Administrator demo is labelled as simulated",
    "status": "Passed"
   },
   {
@@ -374,12 +369,17 @@
   },
   {
    "group": "Functional",
-   "name": "Reports download as CSV",
+   "name": "F10 opens a run with context, checks, confidence and fallback status",
    "status": "Passed"
   },
   {
    "group": "Functional",
    "name": "Presentation moves with buttons and arrow keys",
+   "status": "Passed"
+  },
+  {
+   "group": "Functional",
+   "name": "Reports download as CSV",
    "status": "Passed"
   },
   {
@@ -421,6 +421,17 @@
    "group": "Functional",
    "name": "No browser errors during any test",
    "status": "Passed"
+  },
+  {
+   "group": "Live site",
+   "name": "Browser suite on the deployed site",
+   "status": "Not Executed"
+  },
+  {
+   "group": "Live site",
+   "name": "Behaviour under heavy traffic",
+   "status": "Not Executed",
+   "detail": "Four headless browsers from one address were refused by the host's automatic protection. No load test was run."
   },
   {
    "group": "Build",

@@ -6,6 +6,8 @@ NEXUS compares what employers require, what programs teach and what graduates ca
 
 > All organizations, people and figures in this repository are synthetic. There are no real customers, partnerships or employment outcomes.
 
+Live demo: https://nexus-workforce-intelligence.vercel.app
+
 ## Run it
 
 Needs Node.js 22.
